@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "tiktok"
+version = "0.1.0"
+description = "A TikTok scraper"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "~3.13"
+aiofiles = "^24.1.0"
+colorlog = "^6.9.0"
+httpx = "^0.28.1"
+pydantic = "^2.10.5"
+pydantic-settings = "^2.7.1"
+openai = "^1.61.1"
+orjson = "^3.10.15"
+questionary = "^2.1.0"
+pillow = "^11.1.0"
+yt-dlp = "^2026.3.17"
+faster-whisper = "^1.2.1"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
